@@ -16,7 +16,7 @@ By default, credentials are stored securely in your system keyring:
 
 ### File-based Storage
 
-For systems without keyring support or headless environments, credentials are stored in `~/.config/eero-client/cookies.json`.
+For systems without keyring support or headless environments, credentials are stored in `~/.config/eero/cookies.json`.
 
 ***
 
@@ -42,8 +42,8 @@ client = EeroClient(
 
 | File | Location | Purpose |
 |------|----------|---------|
-| Credentials | `~/.config/eero-client/cookies.json` | Session token storage |
-| Settings | `~/.config/eero-client/config.json` | User preferences |
+| Credentials | `~/.config/eero/cookies.json` | Session token storage |
+| Settings | `~/.config/eero/config.json` | User preferences |
 
 ***
 

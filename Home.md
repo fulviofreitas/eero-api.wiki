@@ -1,6 +1,6 @@
-# 🌐 Eero Client Wiki
+# 🌐 Eero API Wiki
 
-Welcome! Everything you need to master the Eero Client Python API.
+Welcome! Everything you need to master the Eero API Python client.
 
 ## 📚 Guides
 
@@ -17,17 +17,17 @@ Welcome! Everything you need to master the Eero Client Python API.
 ### Install
 
 ```bash
-pip install eero-client
+pip install eero-api
 # or
-uv add eero-client
+uv add eero-api
 ```
 
 <details>
 <summary>📦 Install from source</summary>
 
 ```bash
-git clone https://github.com/fulviofreitas/eero-client.git
-cd eero-client
+git clone https://github.com/fulviofreitas/eero-api.git
+cd eero-api
 pip install .
 
 # For development (includes pytest, black, mypy, ruff)
@@ -60,16 +60,16 @@ asyncio.run(main())
 
 | Resource | URL |
 |----------|-----|
-| 📦 GitHub | [fulviofreitas/eero-client](https://github.com/fulviofreitas/eero-client) |
-| 📦 PyPI | [eero-client](https://pypi.org/project/eero-client/) |
-| 🐛 Issues | [Report a bug](https://github.com/fulviofreitas/eero-client/issues) |
+| 📦 GitHub | [fulviofreitas/eero-api](https://github.com/fulviofreitas/eero-api) |
+| 📦 PyPI | [eero-api](https://pypi.org/project/eero-api/) |
+| 🐛 Issues | [Report a bug](https://github.com/fulviofreitas/eero-api/issues) |
 | 🖥️ CLI | [eero-cli](https://github.com/fulviofreitas/eero-cli) |
 
 ***
 
 ## 🙏 Acknowledgments
 
-This project is a modern revamp of the original [eero-client](https://github.com/343max/eero-client) by [@343max](https://github.com/343max).
+This project is a modern revamp of the original [eero-client](https://github.com/343max/eero-client) by [@343max](https://github.com/343max). Previously known as `eero-client`.
 
 **What's new:**
 

@@ -1,6 +1,6 @@
 # 🔧 Troubleshooting
 
-Common issues and their solutions when using the Eero Client Python API.
+Common issues and their solutions when using the Eero API Python client.
 
 ***
 
@@ -83,7 +83,7 @@ If you see ModuleNotFoundError: No module named eero:
 
 ```bash
 # Install the package
-pip install eero-client
+pip install eero-api
 
 # Or install from source
 pip install -e .
